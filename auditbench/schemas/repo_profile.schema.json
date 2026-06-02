@@ -1,0 +1,44 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RepoProfile",
+  "type": "object",
+  "properties": {
+    "repo_path": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "build_system": {
+      "type": "string"
+    },
+    "contract_files": {
+      "type": "array"
+    },
+    "contract_names": {
+      "type": "array"
+    },
+    "total_source_files": {
+      "type": "integer"
+    },
+    "total_chars": {
+      "type": "integer"
+    },
+    "estimated_tokens": {
+      "type": "integer"
+    },
+    "probable_attack_surfaces": {
+      "type": "array"
+    },
+    "keyword_hits": {
+      "type": "object"
+    },
+    "language_detection": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "repo_path",
+    "language"
+  ]
+}

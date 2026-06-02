@@ -1,0 +1,51 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Shard",
+  "type": "object",
+  "properties": {
+    "shard_id": {
+      "type": "string"
+    },
+    "shard_type": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "risk_score": {
+      "type": "integer"
+    },
+    "reason": {
+      "type": "string"
+    },
+    "primary_files": {
+      "type": "array"
+    },
+    "related_files": {
+      "type": "array"
+    },
+    "keywords": {
+      "type": "array"
+    },
+    "recommended_agents": {
+      "type": "array"
+    },
+    "estimated_tokens": {
+      "type": "integer"
+    },
+    "status": {
+      "enum": [
+        "created",
+        "auditing",
+        "complete"
+      ]
+    }
+  },
+  "required": [
+    "shard_id",
+    "shard_type",
+    "title",
+    "primary_files",
+    "estimated_tokens"
+  ]
+}
